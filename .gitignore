@@ -7,19 +7,5 @@
 *.pem
 *.key
 
-# Ansible
+# ansible
 *.retry
-*.log
-
-# Docker
-*.pid
-*.log
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Other
-*.zip
-*.tar
-*.exe
