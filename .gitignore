@@ -1,0 +1,7 @@
+# Terraform cache and state
+.terraform/
+*.tfstate
+*.tfstate.backup
+crash.log
+*.exe
+.terraform.lock.hcl
