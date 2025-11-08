@@ -1,4 +1,5 @@
 .terraform/
+echo ".terraform/" >> .gitignore
 *.tfstate
 *.tfstate.backup
 .terraform.lock.hcl
