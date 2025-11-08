@@ -1,12 +1,1 @@
-.terraform/
 echo ".terraform/" >> .gitignore
-*.tfstate
-*.tfstate.backup
-.terraform.lock.hcl
-
-# keys
-*.pem
-*.key
-
-# ansible
-*.retry
